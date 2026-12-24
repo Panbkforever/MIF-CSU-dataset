@@ -40,7 +40,7 @@ The segmentation class list contains ten categories: `arrow`, `capacitor`, `chip
 
 ## Availability and citation
 
-The samples in this archive have been authorized for public release. The repository is currently private; the code, model weights, and authorized data are planned for public release upon acceptance of the article. Publication and citation details will be added when available.
+The samples in this archive have been authorized for public release. The code and model weights are planned for public release upon acceptance of the article. Publication and citation details will be added when available.
 
 ## License and contact
 
